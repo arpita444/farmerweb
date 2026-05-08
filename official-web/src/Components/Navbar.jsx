@@ -117,7 +117,7 @@ const Navbar = ({ theme, setTheme }) => {
           className="flex bg-secondary gap-2 text-white rounded-full text-sm max-sm:hidden 
                      items-center px-6 py-2 cursor-pointer hover:scale-103 transition-all font-semibold"
         >
-          Sign in / Login <img src={assets.arrow_icon} alt="arrow" width={14} />
+          Sign Up / Login <img src={assets.arrow_icon} alt="arrow" width={14} />
         </button>
       </div>
     </motion.div>
